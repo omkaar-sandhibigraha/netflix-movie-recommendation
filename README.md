@@ -19,4 +19,4 @@ An end-to-end collaborative filtering movie recommendation engine built on the N
 pip install -r requirements.txt
 jupyter notebook Netflix_Movie_Recommendation_SVD.ipynb
 ```
-*(Place `combined_data.txt` and `movies.csv` from the Netflix Prize dataset in the project root before running.)*
+*(Place `combined_data_1.txt` and `movies.csv` from the Netflix Prize dataset in the project root before running.)*
