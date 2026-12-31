@@ -1,0 +1,13 @@
+# Python data & ML
+data/
+*.csv
+combined_data*.txt
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+.DS_Store
