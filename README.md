@@ -1,5 +1,7 @@
 # Netflix Movie Recommendation System (SVD Collaborative Filtering)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/omkaar-sandhibigraha/netflix-movie-recommendation/blob/main/Netflix_Movie_Recommendation_SVD.ipynb)
+
 An end-to-end collaborative filtering movie recommendation engine built on the Netflix Prize dataset using **Biased SVD (FunkSVD via SGD)** and **Truncated SVD** (`scipy.sparse.linalg.svds`).
 
 ## Key Results
@@ -15,6 +17,7 @@ An end-to-end collaborative filtering movie recommendation engine built on the N
 4. **Personalized Recommendations:** Generates Top-N movie recommendations for individual users alongside their rating history.
 
 ## How to Run
+Developed and executed in **Google Colab** (click the **Open In Colab** badge above), or run locally:
 ```bash
 pip install -r requirements.txt
 jupyter notebook Netflix_Movie_Recommendation_SVD.ipynb
